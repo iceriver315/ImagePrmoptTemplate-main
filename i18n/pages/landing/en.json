@@ -1,0 +1,223 @@
+{
+  "template": "Rongmuse-template-one",
+  "theme": "light",
+  "header": {
+    "brand": {
+      "title": "Rongmuse",
+      "logo": {
+        "src": "/logo.png",
+        "alt": "Rongmuse"
+      },
+      "url": "/"
+    },
+    "nav": {
+      "items": [
+        {
+          "title": "AI Image",
+          "icon": "RiImageAiLine",
+          "children": [
+            {
+              "title": "Nano Banana",
+              "description": "Gemini 2.5 Flash image editor",
+              "url": "/txt-to-image/nano-banana",
+              "icon": "RiFlashlightLine"
+            }
+          ]
+        },
+        {
+          "title": "AI Video",
+          "icon": "RiVideoAddLine",
+          "children": [
+            {
+              "title": "Veo3.0/3.1",
+              "description": "Veo video generation model",
+              "url": "/video-generate/veo",
+              "icon": "RiVideoUploadLine"
+            }
+          ]
+        },
+        {
+          "title": "Pricing",
+          "url": "/pricing",
+          "icon": "RiMoneyDollarCircleLine"
+        }
+      ]
+    },
+    "buttons": [
+      {
+        "title": "Sign In",
+        "url": "/auth/signin",
+        "variant": "default",
+        "target": "_self"
+      }
+    ],
+    "show_sign": true,
+    "show_theme": true,
+    "show_locale": true
+  },
+  "homepage": {
+    "hero": {
+      "title_free": "Free",
+      "title_main": "Create with AI and turn ideas into results faster.",
+      "title_generator": "Generator",
+      "subtitle": "From idea to output, Rongmuse provides a clear and practical AI workflow.",
+      "description": "Supports image-to-prompt, AI image generation, and AI video generation across major models and common creation scenarios.",
+      "try_now": "Get Started",
+      "tutorials": "Guides"
+    },
+    "features": {
+      "image_to_prompt": {
+        "title": "Image to Prompt Converter",
+        "description": "Upload an image and quickly get structured AI prompts you can reuse across major models."
+      },
+      "ai_image_generate": {
+        "title": "AI Image Generate",
+        "description": "Enter text prompts and generate AI images for common creative use cases."
+      },
+      "ai_video_generate": {
+        "title": "AI Video Generate",
+        "description": "Generate AI videos from text or images for short-form and presentation content."
+      }
+    },
+    "suite": {
+      "title": "One AI Workflow from Image to Final Content",
+      "description": "From image analysis and prompt generation to image creation, the workflow is clear and easy to use."
+    },
+    "why_choose": {
+      "title": "Why Choose Our Image-to-Prompt Tool?",
+      "what_is": {
+        "title": "What is Image to Prompt?",
+        "text_1": "Image to prompt",
+        "text_2": " is a method that uses AI to analyze images and produce text descriptions that can be used directly as prompts. Our ",
+        "text_3": "image to prompt generator",
+        "text_4": " is compatible with major platforms including Midjourney, DALL-E, and Stable Diffusion.",
+        "text_5": "Whether you want to reproduce a style, break down composition, or generate similar artwork, our ",
+        "text_6": "image prompt",
+        "text_7": " tools provide stable, reusable outputs."
+      },
+      "how_works": {
+        "title": "How Our Prompt Generator Works",
+        "text_1": "Our ",
+        "text_2": "prompt generator",
+        "text_3": " analyzes images in layers, including subject, scene, style, composition, and atmosphere.",
+        "step_1": "Upload an image to the image prompt analyzer",
+        "step_2": "AI extracts key visual information and generates a description",
+        "step_3": "Get optimized prompts for major tools",
+        "step_4": "Edit as needed and use them for new image creation"
+      },
+      "features_section": {
+        "title": "Core Features",
+        "accurate_analysis_title": "Accurate Image Analysis",
+        "accurate_analysis_desc": "Identify subject, style, color, and composition for clearer prompts.",
+        "fast_generation_title": "Fast Prompt Generation",
+        "fast_generation_desc": "Generate usable prompts in seconds.",
+        "multi_platform_title": "Multi-Platform Compatibility",
+        "multi_platform_desc": "Use outputs in Midjourney, DALL-E, Stable Diffusion, and more.",
+        "customizable_title": "Adjustable Output",
+        "customizable_desc": "Tune length, detail level, and style direction by use case.",
+        "smart_enhancement_title": "Smart Detail Completion",
+        "smart_enhancement_desc": "Automatically adds common visual descriptors to improve completeness.",
+        "free_to_use_title": "Free Trial",
+        "free_to_use_desc": "Core features are available without a credit card."
+      }
+    },
+    "faq": {
+      "title": "Frequently Asked Questions",
+      "q1_question": "What is an image to prompt generator?",
+      "q1_answer": "An image-to-prompt generator is an AI tool that analyzes images and outputs text prompts for platforms like Midjourney, DALL-E, and Stable Diffusion.",
+      "q2_question": "How accurate is the image prompt generation?",
+      "q2_answer": "It identifies subject, style, color, and composition, then outputs editable prompts. You can still fine-tune based on your specific needs.",
+      "q3_question": "Can I use generated prompts with any AI tool?",
+      "q3_answer": "It works with most major image-generation platforms. Minor format adjustments may be needed for specific tools.",
+      "q4_question": "Is the image to prompt generator free?",
+      "q4_answer": "Core features are free. If you need more credits or advanced capabilities, paid plans are available."
+    }
+  },
+  "footer": {
+    "name": "footer",
+    "brand": {
+      "title": "Rongmuse",
+      "description": "Transform your creative vision into reality with our AI-powered prompt generation tools. Convert images to prompts, enhance text prompts, and generate stunning visuals.",
+      "logo": {
+        "src": "/logo.png",
+        "alt": "Rongmuse"
+      },
+      "url": "/"
+    },
+    "copyright": "© 2025 • Rongmuse. All rights reserved.  Rongmuse.service@aimix.pro",
+    "nav": {
+      "items": [
+        {
+          "title": "AI Image",
+          "children": [
+            {
+              "title": "Nano Banana",
+              "url": "/txt-to-image/nano-banana",
+              "target": "_self"
+            }
+          ]
+        },
+        {
+          "title": "AI Video",
+          "children": [
+            {
+              "title": "Veo3.0/3.1",
+              "url": "/video-generate/veo",
+              "target": "_self"
+            },
+            {
+              "title": "AI Video Effects",
+              "url": "/video-effects",
+              "target": "_self"
+            }
+          ]
+        },
+        {
+          "title": "Support & Legal",
+          "children": [
+            {
+              "title": "Contact Us",
+              "url": "/contact",
+              "target": "_self"
+            },
+            {
+              "title": "About Us",
+              "url": "/about",
+              "target": "_self"
+            },
+            {
+              "title": "API",
+              "url": "/developer/api",
+              "target": "_self"
+            },
+            {
+              "title": "Affiliate Program",
+              "url": "/affiliate",
+              "target": "_self"
+            },
+            {
+              "title": "Privacy Policy",
+              "url": "/privacy-policy",
+              "target": "_self"
+            },
+            {
+              "title": "Terms of Service",
+              "url": "/terms-of-service",
+              "target": "_self"
+            }
+          ]
+        }
+      ]
+    },
+    "social": {
+      "items": [
+        {
+          "title": "Email",
+          "icon": "RiMailLine",
+          "url": "mailto:service@rongmuse.com",
+          "target": "_self"
+        }
+      ]
+    }
+  }
+}
